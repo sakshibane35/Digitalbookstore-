@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Bookstore</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f8f9fa;
+}
+
+header {
+    background: #1b263b;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background: #1b263b;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+.search-bar {
+    text-align: center;
+    padding: 15px;
+    background: #ecf0f1;
+}
+
+.search-bar input, .search-bar select {
+    padding: 8px;
+    margin: 5px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.book {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.book img {
+    max-width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    margin-top: 8px;
+    background: #0096c7;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #1b263b;
+}
+
+section {
+    background: #fff;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 60%;
+    border-collapse: collapse;
+    margin-left: 0;
+    border-color: lightblue;
+}
+
+th, td {
+    border: 1px solid;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #1b263b;
+    color: white;
+}
+
+#documentation {
+    text-align: left;
+}
+
+footer {
+    background: #1b263b;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+        overflow-x: auto;
+        display: block;
+    }
+
+    section {
+        margin: 10px;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+<body>
+<header><h1>Digital Bookstore</h1></header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#books">Books</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#documentation">Documentation</a>
+</nav>
+
+<div class="search-bar">
+    <input type="text" placeholder="Search books...">
+    <select>
+        <option>All</option>
+        <option>Programming</option>
+    </select>
+    <button>Search</button>
+</div>
+
+<!-- Books Section -->
+<div class="container" id="books">
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/java-coffee-cup-logo.png" alt="Java Book">
+        <h3>Learn Java</h3>
+        <p>Programming Language</p>
+        <a href="book/java.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/python.png" alt="Python Book">
+        <h3>Learn Python</h3>
+        <p>Programming Language</p>
+        <a href="book/python.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/c-programming.png" alt="C Book">
+        <h3>Learn C</h3>
+        <p>Programming Language</p>
+        <a href="book/c.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/c-plus-plus-logo.png" alt="C++ Book">
+        <h3>Learn C++</h3>
+        <p>Programming Language</p>
+        <a href="book/cpp.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/javascript.png" alt="JavaScript Book">
+        <h3>Learn JavaScript</h3>
+        <p>Programming Language</p>
+        <a href="book/javascript.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/php.png" alt="PHP Book">
+        <h3>Learn PHP</h3>
+        <p>Programming Language</p>
+        <a href="book/php.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/ruby-programming-language.png" alt="Ruby Book">
+        <h3>Learn Ruby</h3>
+        <p>Programming Language</p>
+        <a href="book/ruby.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/sql.png" alt="SQL Book">
+        <h3>Learn SQL</h3>
+        <p>Database Language</p>
+        <a href="book/sql.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/html-5--v1.png" alt="HTML5 Book">
+        <h3>Learn HTML5</h3>
+        <p>Markup Language</p>
+        <a href="book/html5.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+
+    <div class="book">
+        <img src="https://img.icons8.com/color/480/css3.png" alt="CSS Book">
+        <h3>Learn CSS</h3>
+        <p>Style Sheet Language</p>
+        <a href="book/css.pdf" target="_blank" class="btn">View Book</a>
+    </div>
+</div>
+
+<!-- About Section -->
+<section id="about">
+    <h2>About</h2>
+    <p>
+        The <b>Digital Bookstore</b> project is developed with the aim of providing
+        students and learners an easy way to access programming books in one place.
+        Many learners struggle to find reliable study material, so this project
+        collects important resources like Java, Python, C, C++, JavaScript, PHP,
+        SQL, HTML, and CSS in a simple online platform.
+    </p>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <h2>Contact us</h2>
+    <p style="text-align: left;">Guide: Mr S.K.Joshi</p>
+    <table>
+        <tr>
+            <th>SR.NO</th>
+            <th>Name</th>
+            <th>Roll No.</th>
+            <th>Contact Email</th>
+            <th>Class</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Bane Sakshi Suryakant</td>
+            <td>4007</td>
+            <td>sakshibane35@gmail.com</td>
+            <td>BSc(CS)SY</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Dhanorkar Madhura Manikrao</td>
+            <td>4039</td>
+            <td>dhanorkarmadhura@gmail.com</td>
+            <td>BSc(CS)SY</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Jadhav Rushikesh Bandu</td>
+            <td>4058</td>
+            <td>rushijadhav9607@gmail.com</td>
+            <td>BSc(CS)SY</td>
+        </tr>
+    </table>
+</section>
+
+<section id="documentation">
+    <h2>Documentation</h2>
+    <a href="book/Report.pdf" target="_blank" class="btn">Open Report</a>
+    <a href="book/ppt.pptx" target="_blank" class="btn">Open PPT</a>
+    <a href="book/Synopsis.pdf" target="_blank" class="btn">Open Synopsis</a>
+    <p>This section provides an overview and instructions for using the project.</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Digital Bookstore | All Rights Reserved</p>
+</footer>
+</body>
+</html>
